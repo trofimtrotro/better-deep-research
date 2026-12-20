@@ -1,0 +1,27 @@
+better-deep-research
+Copyright 2026 trofimtrotro
+
+This repository contains a modified version of the "deep-research" skill
+from google-gemini/demolab (https://github.com/google-gemini/demolab),
+which is licensed under the Apache License, Version 2.0.
+
+Original file: skills/deep-research/SKILL.md
+Original author: Google Gemini (DemoLab)
+License: Apache License 2.0 (see LICENSE)
+
+Modifications and additions (2026):
+- added an interview stage with a question bank and `question` tool usage to
+  shape vague one-line requests into a precise research brief;
+- added a mandatory research plan checkpoint with quantitative extraction
+  targets (effect sizes, confidence intervals, heterogeneity), a dedicated
+  risk-of-bias / methodological limitations item and a dedicated disagreements
+  and open-questions item;
+- added an academic source profile: scholarly APIs (OpenAlex, Crossref, arXiv,
+  Europe PMC, Semantic Scholar), DOI/PMID metadata, study type, screening rules
+  and conflict handling;
+- adapted tools and subagent usage to OpenCode (websearch, webfetch, browser,
+  general subagents, sessionID follow-ups) and defined report structure,
+  citation and Markdown output requirements;
+- added a README with installation and usage instructions.
+
+The modified skill remains licensed under the Apache License, Version 2.0.
